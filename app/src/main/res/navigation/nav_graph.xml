@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.ruchir55.campuskart.ui.auth.LoginFragment"
+        android:label="@string/sign_in" />
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.ruchir55.campuskart.ui.auth.RegisterFragment"
+        android:label="@string/create_account" />
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.ruchir55.campuskart.ui.home.HomeFragment"
+        android:label="@string/nav_home" />
+    <fragment
+        android:id="@+id/wishlistFragment"
+        android:name="com.ruchir55.campuskart.ui.wishlist.WishlistFragment"
+        android:label="@string/nav_wishlist" />
+    <fragment
+        android:id="@+id/myListingsFragment"
+        android:name="com.ruchir55.campuskart.ui.listing.MyListingsFragment"
+        android:label="@string/nav_my_listings" />
+    <fragment
+        android:id="@+id/inquiriesFragment"
+        android:name="com.ruchir55.campuskart.ui.inquiries.InquiriesFragment"
+        android:label="@string/nav_inquiries" />
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.ruchir55.campuskart.ui.profile.ProfileFragment"
+        android:label="@string/nav_profile" />
+    <fragment
+        android:id="@+id/listingDetailFragment"
+        android:name="com.ruchir55.campuskart.ui.listing.ListingDetailFragment"
+        android:label="@string/listing_details">
+        <argument
+            android:name="listingId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+    <fragment
+        android:id="@+id/listingFormFragment"
+        android:name="com.ruchir55.campuskart.ui.listing.ListingFormFragment"
+        android:label="@string/create_listing">
+        <argument
+            android:name="listingId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+    <fragment
+        android:id="@+id/sendInquiryFragment"
+        android:name="com.ruchir55.campuskart.ui.inquiries.SendInquiryFragment"
+        android:label="@string/contact_seller">
+        <argument
+            android:name="listingId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+    <fragment
+        android:id="@+id/adminFragment"
+        android:name="com.ruchir55.campuskart.ui.admin.AdminFragment"
+        android:label="@string/admin_moderation" />
+    <dialog
+        android:id="@+id/filterDialogFragment"
+        android:name="com.ruchir55.campuskart.ui.home.FilterDialogFragment"
+        android:label="@string/filters">
+        <argument
+            android:name="minPrice"
+            android:defaultValue=""
+            app:argType="string" />
+        <argument
+            android:name="maxPrice"
+            android:defaultValue=""
+            app:argType="string" />
+    </dialog>
+</navigation>

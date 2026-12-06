@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073539020238",
+    "project_id": "campuskart-2200a",
+    "storage_bucket": "campuskart-2200a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073539020238:android:832a53446e6a3929a4279f",
+        "android_client_info": {
+          "package_name": "com.ruchir55.campuskart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJYliZknDOtTzW9mmhiq0X-NAVxMkUycc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
